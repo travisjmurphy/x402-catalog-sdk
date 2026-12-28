@@ -1,0 +1,68 @@
+{
+  "schema": "x402-catalog-sdk/preset/1",
+  "name": "loudtzu-origins",
+  "description": "Live LOUDTZU x402 mainnet Workers on Base (eip155:8453) paying to 0x26ABDBD6cfC29e49Dae97643Ea979677744A6866. Excludes endpoints that are offline for refresh and older Workers that pay to a retired wallet.",
+  "defaultNetwork": "eip155:8453",
+  "expectedNetwork": "eip155:8453",
+  "expectedPayTo": "0x26ABDBD6cfC29e49Dae97643Ea979677744A6866",
+  "maxProbesPerOrigin": 5,
+  "denylist": [],
+  "origins": [
+    {
+      "id": "x402-launch-check",
+      "name": "Launch Check",
+      "baseUrl": "https://x402-launch-check.loudtzu.workers.dev",
+      "probePath": "/check",
+      "description": "Pre-launch readiness check for web endpoints and x402 services."
+    },
+    {
+      "id": "x402-seller-reliability",
+      "name": "Seller Reliability",
+      "baseUrl": "https://x402-seller-reliability.loudtzu.workers.dev",
+      "probePath": "/seller",
+      "description": "Reliability and uptime check for x402 seller endpoints."
+    },
+    {
+      "id": "x402-token-cards",
+      "name": "Token Cards",
+      "baseUrl": "https://x402-token-cards.loudtzu.workers.dev",
+      "probePath": "/verdict",
+      "description": "Structured onchain token risk verdict card."
+    },
+    {
+      "id": "x402-task-router",
+      "name": "Task Router",
+      "baseUrl": "https://x402-task-router.loudtzu.workers.dev",
+      "probePath": "/route",
+      "description": "Routes agent tasks to verified tools and endpoints."
+    },
+    {
+      "id": "x402-deps-preflight",
+      "name": "Dependency Pre-flight",
+      "baseUrl": "https://x402-deps-preflight.loudtzu.workers.dev",
+      "probePath": "/deps/check",
+      "description": "Preflight safety and health check for package dependencies."
+    },
+    {
+      "id": "x402-public-data",
+      "name": "Public Data",
+      "baseUrl": "https://x402-public-data.loudtzu.workers.dev",
+      "probePath": "/weather/brief",
+      "description": "Open-government public data briefs (weather and civic feeds)."
+    },
+    {
+      "id": "x402-payee-preflight",
+      "name": "Payee Preflight",
+      "baseUrl": "https://x402-payee-preflight.loudtzu.workers.dev",
+      "probePath": "/payee/check",
+      "description": "Safety preflight check on an x402 payee address or endpoint."
+    },
+    {
+      "id": "agent-research-docs",
+      "name": "Agent Research Docs",
+      "baseUrl": "https://agent-research-docs.loudtzu.workers.dev",
+      "probePath": "/docs/x402-facilitators",
+      "description": "Curated technical reference dossiers for AI agents."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "x402-catalog-sdk",
+  "version": "0.1.0",
+  "description": "Zero-dependency x402 discovery crawler and agent catalog generator: unpaid route discovery across well-known, MCP, OpenAPI and llms.txt, live 402 quote extraction, and catalog.json / llms.txt / CATALOG.md / mcp-config.json exports.",
+  "license": "MIT",
+  "author": "LOUDTZU",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./presets/loudtzu-origins.json": "./presets/loudtzu-origins.json"
+  },
+  "bin": {
+    "x402-catalog-sdk": "./bin/x402-catalog-sdk.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "presets/",
+    "types/",
+    "docs/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node scripts/check.js",
+    "smoke:live": "node bin/x402-catalog-sdk.js crawl --preset loudtzu-origins --out-dir examples/loudtzu"
+  },
+  "keywords": [
+    "x402",
+    "catalog",
+    "discovery",
+    "mcp",
+    "agents",
+    "usdc",
+    "base"
+  ]
+}
